@@ -1,0 +1,42 @@
+# ==============================
+# SECRETS & CREDENTIALS
+# ==============================
+.env
+*.env
+.env.*
+
+# ==============================
+# PYTHON
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyd
+venv/
+.venv/
+env/
+
+# ==============================
+# DBT
+# ==============================
+dbt/profiles.yml
+dbt/my_project/target/
+dbt/my_project/logs/
+dbt/.user.yml
+dbt/logs/
+
+# ==============================
+# AIRFLOW
+# ==============================
+logs/
+config/airflow.cfg
+
+# ==============================
+# DOCKER
+# ==============================
+# (docker-compose.yml is kept but secrets must be moved to .env)
+
+# ==============================
+# OS
+# ==============================
+.DS_Store
+Thumbs.db

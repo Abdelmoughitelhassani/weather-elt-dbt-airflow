@@ -1,0 +1,18 @@
+sources:
+  - name: public
+    database: db
+    schema: public
+    tables:
+      - name: weather_data
+        columns:
+          - name: id
+          - name: recorded_time
+          - name: city
+          - name: temperature
+          - name: weather_desc
+          - name: humidity
+          - name: wind_speed
+          - name: air_quality_co
+          - name: air_quality_no2
+          - name: air_quality_pm2_5
+          - name: recorded_at
